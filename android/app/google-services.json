@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "224027668875",
+    "firebase_url": "https://dummy-firebase-10f47-default-rtdb.firebaseio.com",
+    "project_id": "dummy-firebase-10f47",
+    "storage_bucket": "dummy-firebase-10f47.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224027668875:android:82feaa10a57de2f9947f8e",
+        "android_client_info": {
+          "package_name": "com.MotionBit.dummy_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS7EjfIyOTEt5vjTPwhfNe4GR8KrUGQ7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
